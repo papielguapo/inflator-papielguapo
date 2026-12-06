@@ -1,0 +1,7 @@
+INFLATOR 1.2.0
+REA 7.0.0 + Ghidra 12.2: análisis del Oxford Inflator Native 1.7.1.3039 x86 instalado.
+SHA256 original: d6696ecf9969203b40493c62b3656dc99ffabd2d04547fdcfdce782952416a97
+La reconstrucción usa evidencia de procesamiento, curva, filtros, controles y suavizado.
+La validación usa audio float32 crudo. Resultados y límites en Analysis/ y README.md.
+El bundle REA completo se conserva localmente, fuera del contenido preparado para publicación.
+Los anteriores ajustes polinomiales estáticos no forman parte del motor 1.2.0.

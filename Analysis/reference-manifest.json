@@ -1,0 +1,345 @@
+{
+  "input": "validation-input-48k-f32.raw",
+  "encoding": "little-endian float32 interleaved stereo",
+  "sample_rate": 48000,
+  "frames": 384000,
+  "sha256": "ac7df81710f2bc5453b16ccae197fcb5e1c81722dc4c1a068a67ef4cd0ef290d",
+  "generator": "generate_vector.py",
+  "sections": [
+    "silence",
+    "low tones",
+    "high tones",
+    "silence",
+    "antiphase",
+    "impulses",
+    "channel asymmetry",
+    "decaying PRNG noise",
+    "over-unity tones",
+    "square changes",
+    "silence tail"
+  ],
+  "original_identity": {
+    "path": "C:\\Program Files\\Vstplugins\\Sonnox Oxford Plugins\\Oxford Inflator Native.dll",
+    "machine_hex": "0x14c",
+    "bytes": 1822720,
+    "sha256": "d6696ecf9969203b40493c62b3656dc99ffabd2d04547fdcfdce782952416a97"
+  },
+  "controls_log": "runtime-controls.txt",
+  "cases": [
+    {
+      "name": "bypass",
+      "parameters_normalized": [
+        0.8,
+        0.7,
+        0.9,
+        0.4,
+        0,
+        1,
+        1
+      ],
+      "sample_rate": 48000,
+      "block_size": 512,
+      "output": "original-bypass-48k-f32.raw",
+      "sha256": "feb83ae04aab90b3c23fac1c81bd7f09817665ba9514ace79a6665d88615dd11",
+      "bytes": 3072000,
+      "log": "original-bypass.log"
+    },
+    {
+      "name": "default",
+      "parameters_normalized": [
+        0.3333333333333333,
+        0,
+        0.5,
+        1,
+        1,
+        0,
+        1
+      ],
+      "sample_rate": 48000,
+      "block_size": 512,
+      "output": "original-default-48k-f32.raw",
+      "sha256": "bd77dcec3edec079a87976405cb87136aa78a3a4ea1d64099411845f123c2213",
+      "bytes": 3072000,
+      "log": "original-default.log"
+    },
+    {
+      "name": "full-noClip",
+      "parameters_normalized": [
+        0.3333333333333333,
+        1,
+        0.5,
+        1,
+        1,
+        0,
+        0
+      ],
+      "sample_rate": 48000,
+      "block_size": 512,
+      "output": "original-full-noClip-48k-f32.raw",
+      "sha256": "c05455ce9e1b7a82aa81d902398d9b24cc70b72ba85860d6a50484a02c6504ef",
+      "bytes": 3072000,
+      "log": "original-full-noClip.log"
+    },
+    {
+      "name": "full-clip",
+      "parameters_normalized": [
+        0.3333333333333333,
+        1,
+        0.5,
+        1,
+        1,
+        0,
+        1
+      ],
+      "sample_rate": 48000,
+      "block_size": 512,
+      "output": "original-full-clip-48k-f32.raw",
+      "sha256": "b6e843c40db273be3f6503953472b7f9edf7fa1bf1126529f324977228ec449e",
+      "bytes": 3072000,
+      "log": "original-full-clip.log"
+    },
+    {
+      "name": "split",
+      "parameters_normalized": [
+        0.3333333333333333,
+        0.75,
+        0.7,
+        0.8,
+        1,
+        1,
+        1
+      ],
+      "sample_rate": 48000,
+      "block_size": 512,
+      "output": "original-split-48k-f32.raw",
+      "sha256": "ee1a5769a005755476db9758a8982209f3f2faa1fc0fd51896bca4edfeb4e0a3",
+      "bytes": 3072000,
+      "log": "original-split.log"
+    },
+    {
+      "name": "curve-low",
+      "parameters_normalized": [
+        0.45,
+        1,
+        0,
+        0.65,
+        1,
+        0,
+        0
+      ],
+      "sample_rate": 48000,
+      "block_size": 512,
+      "output": "original-curve-low-48k-f32.raw",
+      "sha256": "d7187589cfc1845fe44e2becf148a8dc7d1c811539207913b62d051caf9693f4",
+      "bytes": 3072000,
+      "log": "original-curve-low.log"
+    },
+    {
+      "name": "curve-high",
+      "parameters_normalized": [
+        0.6,
+        0.37,
+        1,
+        0.9,
+        1,
+        0,
+        0
+      ],
+      "sample_rate": 48000,
+      "block_size": 512,
+      "output": "original-curve-high-48k-f32.raw",
+      "sha256": "36816b0160b6f60df8e0f2f17018907fac07339dc587cad87da87cdb8e6e9998",
+      "bytes": 3072000,
+      "log": "original-curve-high.log"
+    },
+    {
+      "name": "arbitrary",
+      "parameters_normalized": [
+        0.37,
+        0.61,
+        0.31,
+        0.73,
+        1,
+        0,
+        0
+      ],
+      "sample_rate": 48000,
+      "block_size": 512,
+      "output": "original-arbitrary-48k-f32.raw",
+      "sha256": "8cfa2c60e4ab02cc004fcfc2b2b7fbc4ee5dc84cbf3d0b35b7064633428943fa",
+      "bytes": 3072000,
+      "log": "original-arbitrary.log"
+    },
+    {
+      "name": "full-noClip-repeat",
+      "parameters_normalized": [
+        0.3333333333333333,
+        1,
+        0.5,
+        1,
+        1,
+        0,
+        0
+      ],
+      "sample_rate": 48000,
+      "block_size": 512,
+      "output": "original-full-noClip-repeat-48k-f32.raw",
+      "sha256": "c05455ce9e1b7a82aa81d902398d9b24cc70b72ba85860d6a50484a02c6504ef",
+      "bytes": 3072000,
+      "log": "original-full-noClip-repeat.log"
+    },
+    {
+      "name": "out-neutral",
+      "parameters_normalized": [
+        0.3333333333333333,
+        0.7,
+        0.9,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sample_rate": 48000,
+      "block_size": 512,
+      "output": "original-out-neutral-48k-f32.raw",
+      "sha256": "bd77dcec3edec079a87976405cb87136aa78a3a4ea1d64099411845f123c2213",
+      "bytes": 3072000,
+      "log": "original-out-neutral.log"
+    },
+    {
+      "name": "out-gains",
+      "parameters_normalized": [
+        0.8,
+        0.7,
+        0.9,
+        0.4,
+        0,
+        0,
+        0
+      ],
+      "sample_rate": 48000,
+      "block_size": 512,
+      "output": "original-out-gains-48k-f32.raw",
+      "sha256": "feb83ae04aab90b3c23fac1c81bd7f09817665ba9514ace79a6665d88615dd11",
+      "bytes": 3072000,
+      "log": "original-out-gains.log"
+    },
+    {
+      "name": "in-matched",
+      "parameters_normalized": [
+        0.3333333333333333,
+        0.7,
+        0.9,
+        1,
+        1,
+        0,
+        0
+      ],
+      "sample_rate": 48000,
+      "block_size": 512,
+      "output": "original-in-matched-48k-f32.raw",
+      "sha256": "6e2a688b191a811202855fd5dc060adbd75504605318e5dad7403b3b18530275",
+      "bytes": 3072000,
+      "log": "original-in-matched.log"
+    },
+    {
+      "name": "out-input-only",
+      "parameters_normalized": [
+        0.8,
+        0,
+        0.5,
+        1,
+        0,
+        0,
+        0
+      ],
+      "sample_rate": 48000,
+      "block_size": 512,
+      "output": "original-out-input-only-48k-f32.raw",
+      "sha256": "e3587a6f80b7f1318cf9765bd0d4d02de110d11eec4bb76eac836451eb930444",
+      "bytes": 3072000,
+      "log": "original-out-input-only.log"
+    },
+    {
+      "name": "out-output-only",
+      "parameters_normalized": [
+        0.3333333333333333,
+        0,
+        0.5,
+        0.4,
+        0,
+        0,
+        0
+      ],
+      "sample_rate": 48000,
+      "block_size": 512,
+      "output": "original-out-output-only-48k-f32.raw",
+      "sha256": "19966feea7147c10dcaff98914a5affc56339cc552a4745d931afb55be043e5c",
+      "bytes": 3072000,
+      "log": "original-out-output-only.log"
+    }
+  ],
+  "repeat_max_abs_error": 0.0,
+  "repeat_identical_bytes": true,
+  "controls_observed": [
+    "PARAM 0 name=Input Gain label=dB default=0.333333343 display=0.0",
+    "PARAM 1 name=Effect label=% default=0 display=0.0",
+    "PARAM 2 name=Curve label= default=0.5 display=0.0",
+    "PARAM 3 name=Output Gain label=dB default=1 display=0.0",
+    "PARAM 4 name=In label= default=1 display=In",
+    "PARAM 5 name=Band Split label= default=0 display=Off",
+    "PARAM 6 name=Clip 0dBr label= default=1 display=On"
+  ],
+  "runtime_vendor_version": 1701,
+  "runtime_latency_reported": 0,
+  "mapping": {
+    "input_gain_db": "18*n-6",
+    "effect_percent": "100*n",
+    "curve": "100*n-50",
+    "output_gain_db": "12*n-12",
+    "boolean_threshold": "strictly greater than0.5 -> on, otherwiseoff"
+  },
+  "observed_out_behavior": [
+    "Below-unity samples are unchanged with unity input/output gain, aside from tiny alternating anti-denormal signal.",
+    "Input and output gain remain active when Out.",
+    "Over-unity samples are limited even with Out and ClipOff.",
+    "Do not equate In/Out to host-level full dry bypass."
+  ],
+  "limitations": [
+    "Metadata is VST2 observable data, not a reconstruction claim.",
+    "This runtime task uses the normal installed API; it does not modify licensing.",
+    "Static or runtime findings alone do not prove universal1:1 equivalence."
+  ],
+  "gain_observations": {
+    "input_norm_0_8_factor": 2.639015853013418,
+    "output_norm_0_4_factor": 0.43527530068959186,
+    "candidate_input_formula": "2 ** (3*n - 1)",
+    "candidate_output_formula": "2 ** (2*n - 2)",
+    "authority": "controlled runtime observation with Out; static confirmation is separate",
+    "out_peak_order": "Input gain -> limiting at +/-1 -> output gain in tested Out cases"
+  },
+  "out_split_clip_comparison": {
+    "identical_bytes": true,
+    "max_abs_error": 0,
+    "left": "original-out-gains-48k-f32.raw",
+    "right": "original-bypass-48k-f32.raw"
+  },
+  "tool_sources": [
+    {
+      "file": "probe.cpp",
+      "sha256": "41be74a9cbbb1baa6c7ab23dc05f3540ef7ddd1241f9b3f52dc61809a0d33907"
+    },
+    {
+      "file": "render.cpp",
+      "sha256": "647df0b48f07f0f3adfa4f266083bcb97f276e929f952c6dd9233cc9badfc272"
+    },
+    {
+      "file": "generate_vector.py",
+      "sha256": "db9d38da753fe3d6eea0439ab889652325cc45d4f00eb1dbb57d96f4be23af63"
+    },
+    {
+      "file": "run_reference_cases.py",
+      "sha256": "935febc272783ee6f94e3763c532694b444f1d9cf4781d2705df528a02f72698"
+    }
+  ]
+}

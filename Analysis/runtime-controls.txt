@@ -1,0 +1,72 @@
+METADATA name=Oxford Inflator Native product=Oxford Inflator Native vendor=Sonnox params=7 inputs=2 outputs=2 latency=0 uniqueID=4f494e54 version=1 vstVersion=2400 vendorVersion=1701
+PARAM 0 name=Input Gain label=dB default=0.333333343 display=0.0
+VALUE 0 norm=0 read=0 display=-6.0
+VALUE 0 norm=0.100000001 read=0.100000001 display=-4.2
+VALUE 0 norm=0.25 read=0.25 display=-1.5
+VALUE 0 norm=0.49000001 read=0.49000001 display=2.8
+VALUE 0 norm=0.5 read=0.5 display=3.0
+VALUE 0 norm=0.50999999 read=0.50999999 display=3.2
+VALUE 0 norm=0.75 read=0.75 display=7.5
+VALUE 0 norm=0.899999976 read=0.899999976 display=10.2
+VALUE 0 norm=1 read=1 display=12.0
+PARAM 1 name=Effect label=% default=0 display=0.0
+VALUE 1 norm=0 read=0 display=0.0
+VALUE 1 norm=0.100000001 read=0.100000001 display=10.0
+VALUE 1 norm=0.25 read=0.25 display=25.0
+VALUE 1 norm=0.49000001 read=0.49000001 display=49.0
+VALUE 1 norm=0.5 read=0.5 display=50.0
+VALUE 1 norm=0.50999999 read=0.50999999 display=51.0
+VALUE 1 norm=0.75 read=0.75 display=75.0
+VALUE 1 norm=0.899999976 read=0.899999976 display=90.0
+VALUE 1 norm=1 read=1 display=100.0
+PARAM 2 name=Curve label= default=0.5 display=0.0
+VALUE 2 norm=0 read=0 display=-50.0
+VALUE 2 norm=0.100000001 read=0.100000001 display=-40.0
+VALUE 2 norm=0.25 read=0.25 display=-25.0
+VALUE 2 norm=0.49000001 read=0.49000001 display=-1.0
+VALUE 2 norm=0.5 read=0.5 display=0.0
+VALUE 2 norm=0.50999999 read=0.50999999 display=1.0
+VALUE 2 norm=0.75 read=0.75 display=25.0
+VALUE 2 norm=0.899999976 read=0.899999976 display=40.0
+VALUE 2 norm=1 read=1 display=50.0
+PARAM 3 name=Output Gain label=dB default=1 display=0.0
+VALUE 3 norm=0 read=0 display=-12.0
+VALUE 3 norm=0.100000001 read=0.100000001 display=-10.8
+VALUE 3 norm=0.25 read=0.25 display=-9.0
+VALUE 3 norm=0.49000001 read=0.49000001 display=-6.1
+VALUE 3 norm=0.5 read=0.5 display=-6.0
+VALUE 3 norm=0.50999999 read=0.50999999 display=-5.9
+VALUE 3 norm=0.75 read=0.75 display=-3.0
+VALUE 3 norm=0.899999976 read=0.899999976 display=-1.2
+VALUE 3 norm=1 read=1 display=0.0
+PARAM 4 name=In label= default=1 display=In
+VALUE 4 norm=0 read=0 display=Out
+VALUE 4 norm=0.100000001 read=0.100000001 display=Out
+VALUE 4 norm=0.25 read=0.25 display=Out
+VALUE 4 norm=0.49000001 read=0.49000001 display=Out
+VALUE 4 norm=0.5 read=0.5 display=Out
+VALUE 4 norm=0.50999999 read=0.50999999 display=In
+VALUE 4 norm=0.75 read=0.75 display=In
+VALUE 4 norm=0.899999976 read=0.899999976 display=In
+VALUE 4 norm=1 read=1 display=In
+PARAM 5 name=Band Split label= default=0 display=Off
+VALUE 5 norm=0 read=0 display=Off
+VALUE 5 norm=0.100000001 read=0.100000001 display=Off
+VALUE 5 norm=0.25 read=0.25 display=Off
+VALUE 5 norm=0.49000001 read=0.49000001 display=Off
+VALUE 5 norm=0.5 read=0.5 display=Off
+VALUE 5 norm=0.50999999 read=0.50999999 display=On
+VALUE 5 norm=0.75 read=0.75 display=On
+VALUE 5 norm=0.899999976 read=0.899999976 display=On
+VALUE 5 norm=1 read=1 display=On
+PARAM 6 name=Clip 0dBr label= default=1 display=On
+VALUE 6 norm=0 read=0 display=Off
+VALUE 6 norm=0.100000001 read=0.100000001 display=Off
+VALUE 6 norm=0.25 read=0.25 display=Off
+VALUE 6 norm=0.49000001 read=0.49000001 display=Off
+VALUE 6 norm=0.5 read=0.5 display=Off
+VALUE 6 norm=0.50999999 read=0.50999999 display=On
+VALUE 6 norm=0.75 read=0.75 display=On
+VALUE 6 norm=0.899999976 read=0.899999976 display=On
+VALUE 6 norm=1 read=1 display=On
+SUCCESS

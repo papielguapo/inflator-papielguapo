@@ -1,0 +1,9 @@
+build/
+Binaries/
+Validation/
+*.raw
+*.user
+Analysis/REA-evidence.json
+docs/editor-final.png
+docs/reference-static-measurements.csv
+docs/static-fit.json

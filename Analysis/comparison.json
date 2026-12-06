@@ -1,0 +1,100 @@
+[
+  {
+    "name": "bypass",
+    "max_abs": 0.0,
+    "rms": 0.0,
+    "equal_samples": 768000,
+    "samples": 768000
+  },
+  {
+    "name": "default",
+    "max_abs": 0.0,
+    "rms": 0.0,
+    "equal_samples": 768000,
+    "samples": 768000
+  },
+  {
+    "name": "full-noClip",
+    "max_abs": 0.0,
+    "rms": 0.0,
+    "equal_samples": 768000,
+    "samples": 768000
+  },
+  {
+    "name": "full-clip",
+    "max_abs": 0.0,
+    "rms": 0.0,
+    "equal_samples": 768000,
+    "samples": 768000
+  },
+  {
+    "name": "split",
+    "max_abs": 3.552713678800501e-15,
+    "rms": 1.28197727724984e-17,
+    "equal_samples": 765718,
+    "samples": 768000
+  },
+  {
+    "name": "curve-low",
+    "max_abs": 0.0,
+    "rms": 0.0,
+    "equal_samples": 768000,
+    "samples": 768000
+  },
+  {
+    "name": "curve-high",
+    "max_abs": 0.0,
+    "rms": 0.0,
+    "equal_samples": 768000,
+    "samples": 768000
+  },
+  {
+    "name": "arbitrary",
+    "max_abs": 0.0,
+    "rms": 0.0,
+    "equal_samples": 768000,
+    "samples": 768000
+  },
+  {
+    "name": "full-noClip-repeat",
+    "max_abs": 0.0,
+    "rms": 0.0,
+    "equal_samples": 768000,
+    "samples": 768000
+  },
+  {
+    "name": "out-neutral",
+    "max_abs": 0.0,
+    "rms": 0.0,
+    "equal_samples": 768000,
+    "samples": 768000
+  },
+  {
+    "name": "out-gains",
+    "max_abs": 0.0,
+    "rms": 0.0,
+    "equal_samples": 768000,
+    "samples": 768000
+  },
+  {
+    "name": "in-matched",
+    "max_abs": 0.0,
+    "rms": 0.0,
+    "equal_samples": 768000,
+    "samples": 768000
+  },
+  {
+    "name": "out-input-only",
+    "max_abs": 0.0,
+    "rms": 0.0,
+    "equal_samples": 768000,
+    "samples": 768000
+  },
+  {
+    "name": "out-output-only",
+    "max_abs": 0.0,
+    "rms": 0.0,
+    "equal_samples": 768000,
+    "samples": 768000
+  }
+]

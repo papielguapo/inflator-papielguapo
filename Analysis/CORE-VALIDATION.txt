@@ -1,0 +1,33 @@
+Independent Oxford core validation
+==================================
+OxfordCore.h is an independent C++17 transcription of saved REA pseudocode and native disassembly. It does not load or contain original DLL bytes. The original installed plugin is loaded normally only by render.exe, the research reference host.
+
+API:
+ OxfordCore core;
+ core.prepare(sampleRate);
+ core.setNormalized({input,effect,curve,output,in,split,clip}, true);
+ auto stereo = core.process(left, right);
+ // Parameter changes: setNormalized(next, false), once at requested event frame.
+ // true resets filter states, epsilon and smoothing current values.
+ // processMono(x) returns left processing; independent native mono reference not yet rendered.
+
+Recovered behavior:
+ - Input range label -6 to +12dB and output -12 to0dB use float-rounded natural exponential mapping rather than literal dB pow10.
+ - Shape and crossover filters, boolean threshold >0.5, pre-shape clipping, live IN, smoothing buckets, and alternating 7e-15 denormal epsilon reproduced.
+ - IN off retains input/output gains and clipping; it is not raw host bypass.
+ - No host lookahead or processing latency reported (0).
+
+Evidence and measurement:
+ - comparison.json: fourteen 8-second stereo vectors at48k/512. Thirteen bit identical. Split tiny residual max3.552713678800501e-15 RMS1.28197727724984e-17.
+ - comparison-extra.json:44.1k/96k/192k, blocks1/63/1024 plus control endpoints. Maximum split residual1.7763568394002505e-15. Endpoint no-split case bit identical.
+ - comparison-transitions.json: three simultaneous changes of all controls during8seconds, including IN and split toggles, block100. 768000 float samples bit identical.
+ - comparison-matrix.json: four rates x four block sizes, see exact rows.
+ - reference-manifest.json: original identity, source input hash, parameter arrays and golden output hashes.
+ - compile core with /fp:strict, optimization /O2, x64. No fast-math or contraction assumed.
+
+Limits:
+ - This establishes agreement for the measured vectors and controls; it is not a universal proof of binary equivalence.
+ - Native mono and Float64 paths are not directly measured. Output dithering/wordlength modes beyond default VST float path are not exposed by seven controls and are not implemented.
+ - Sample rates outside44.1k..192k not measured; unusual sample-rate bucket edge behavior may differ.
+ - Meter hold/decay is a UI/host behavior separate from the reconstructed per-frame DSP; the header exposes internal activity values but does not reproduce original GUI meter ballistics.
+ - Original uses x87; tiny last-bit crossover residual in near-silent samples remains on x64 double.
