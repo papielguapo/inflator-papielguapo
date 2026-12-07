@@ -1,4 +1,12 @@
-# INFLATOR 1.2.0
+# INFLATOR PAPIELGUAPO
+
+**Versión 1.2.0 · Windows x64 · VST3**
+
+Procesador de densidad armónica para dar presencia y cuerpo con Input, Effect, Curve y Output; incluye CLIP y BAND SPLIT.
+
+[Descargar](https://github.com/papielguapo/inflator-papielguapo/releases/latest) · [Console Link](https://github.com/papielguapo/console-link-papielguapo) · [VCA Comp](https://github.com/papielguapo/vca-comp-papielguapo)
+
+![Interfaz actual de INFLATOR](docs/editor.png)
 
 VST3 independiente de papielguapo, C++17 / JUCE 8. El motor se ha reconstruido mediante REA del Oxford Inflator Native 1.7.1.3039 instalado y contrastado con renders de referencia. El producto no carga ni incluye el plugin original y funciona sin Sonnox instalado.
 
@@ -19,17 +27,16 @@ Referencia original SHA256: `d6696ecf9969203b40493c62b3656dc99ffabd2d04547fdcfdc
 
 Estas mediciones establecen equivalencia en los casos probados, no una prueba universal de identidad binaria. El original usa x87; quedan diferencias ínfimas en muestras casi silenciosas de Band Split. No están validados contra el original la ruta mono, float64, modos de dithering/wordlength ni frecuencias fuera de la matriz. Los medidores y su caída visual son propios.
 
-Los resultados medidos están en `Analysis/`; el bundle REA completo se conserva localmente. `Source/OxfordCore.h` contiene el núcleo autónomo; el host que carga el original se usa solo para investigación y no se distribuye dentro del VST3. Las sesiones antiguas pueden sonar distinto: ahora se usa el motor reconstruido y los rangos originales.
+Los resultados completos y el bundle REA se conservan localmente en `Analysis/`; el repositorio público incluye [mediciones estáticas](docs/reference-static-measurements.csv) y [ajuste documentado](docs/static-fit.json). `Source/OxfordCore.h` contiene el núcleo autónomo; el host que carga el original se usa solo para investigación y no se distribuye dentro del VST3. Las sesiones antiguas pueden sonar distinto: ahora se usa el motor reconstruido y los rangos originales.
 
-Validación del producto integrado: `Analysis/integrated-comparison.json`; pluginval nivel 5 SUCCESS.
+Validación local del producto integrado: `Analysis/integrated-comparison.json`; pluginval nivel 5 SUCCESS. Las cifras anteriores corresponden a esa verificación documentada de 1.2.0.
 
 ## Interfaz
 
-Skin unificada con BUS COMP y Console Link: marco metálico, contorno interior redondeado, cabecera STEREO / 500, tornillos y firma con la misma proporción. IN/OUT mantienen escala térmica de frío a amarillo, naranja y rojo. Se conservan cuatro knobs, medidores digitales, tres botones cuadrados y cuatro tornillos. ACTIVITY usa un degradado naranja y amarillo. CLIP activo se ilumina rojo. Formato 420 × 744, escalable proporcionalmente de 100 a 672 píxeles de ancho. Recuerda el último tamaño en preferencias y el tamaño guardado por instancia en el proyecto. Los tests usan preferencias aisladas.
+Skin unificada con VCA COMP y Console Link: marco metálico, contorno interior redondeado, cabecera STEREO / 500, tornillos y firma con la misma proporción. IN/OUT mantienen escala térmica de frío a amarillo, naranja y rojo. Se conservan cuatro knobs, medidores digitales, tres botones cuadrados y cuatro tornillos. ACTIVITY usa un degradado naranja y amarillo. CLIP activo se ilumina rojo. Formato 420 × 744, escalable proporcionalmente de 100 a 672 píxeles de ancho. Recuerda el último tamaño en preferencias y el tamaño guardado por instancia en el proyecto. Los tests usan preferencias aisladas.
 
 Nombre de plugin y archivo: INFLATOR. Se mantienen los identificadores VST3 y los siete IDs de parámetros.
 
-![Editor real](docs/editor.png)
 
 ## Compilar
 
@@ -43,4 +50,4 @@ El núcleo se compila con `/fp:strict` en MSVC. El VST3 queda en `build/PapiInfl
 
 ## Descarga
 
-[VST3 Windows x64, versión 1.2.0](https://github.com/papielguapo/inflator/releases/tag/v1.2.0). Descomprime y copia la carpeta completa `INFLATOR.vst3` a `C:/Program Files/Common Files/VST3/`. Reinicia el DAW tras actualizar.
+[VST3 Windows x64, versión 1.2.0](https://github.com/papielguapo/inflator-papielguapo/releases/tag/v1.2.0). Descomprime y copia la carpeta completa `INFLATOR.vst3` a `C:/Program Files/Common Files/VST3/`. Reinicia el DAW tras actualizar.
