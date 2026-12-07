@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.22)
-project(PapiInflate VERSION 1.2.0 LANGUAGES C CXX)
+project(PapiInflate VERSION 1.2.1 LANGUAGES C CXX)
 set(JUCE_PATH "" CACHE PATH "Local JUCE 8")
 if(JUCE_PATH)
  add_subdirectory("${JUCE_PATH}" JUCE)

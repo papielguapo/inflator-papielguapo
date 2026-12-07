@@ -11,5 +11,5 @@ private: void timerCallback()override;
  std::array<std::unique_ptr<SA>,4> sa;std::array<std::unique_ptr<BA>,3> ba;
  juce::TooltipWindow tips{this,600};
  bool initializingSize=true;
- std::array<float,2> peakDb{-60,-60},rmsDb{-60,-60},inputDb{-60,-60},activity{};
+ std::array<float,2> peakDb{-60,-60},inputDb{-60,-60},activity{};
 };
